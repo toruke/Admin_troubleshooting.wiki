@@ -4,7 +4,7 @@
 
 ## Collecte des symptômes : 
 
-###symptome:
+### symptome :
 
 >* quand je **ping www.google.com** on vois 
 ![image](https://github.com/user-attachments/assets/34933be0-2b08-4b80-8daf-b81e98003c0d)
