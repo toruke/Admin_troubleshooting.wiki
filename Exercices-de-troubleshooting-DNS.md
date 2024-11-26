@@ -17,7 +17,7 @@ quand on **dig www.google.com** sur le client on vois aussi l'erreur de refue de
 ![image](https://github.com/user-attachments/assets/31e0ecf7-6e41-4e2f-ae7e-84a4f1e03cd0)
 
 
-si on utilise le **named-checkconf**sur le resolver il nous montre une erreur 
+si on utilise le **named-checkconf** sur le resolver il nous montre une erreur 
 ![image](https://github.com/user-attachments/assets/6f36511d-bd5f-458f-8e2f-dd72e48938e4)
 il manque les forward only;
 
@@ -40,7 +40,10 @@ www.woodytoys.lab n'est pas accessible en gros l'utilisateur ne peux pas accéde
 ## Collecte des symptômes : 
 
 ont lance wireshark sur l'interface client
+
 si ont fait un dig www.woodytoys.lab toujour sur le client on vois se si
+![image](https://github.com/user-attachments/assets/13789d2f-58ec-4407-a890-bf2e8e59ca2b)
+et sur wireshark
 ![Capture d’écran du 2024-11-26 16-18-55](https://github.com/user-attachments/assets/0230d749-7018-440a-b075-25b578f8d9c2)
 on vois No such name A www.woodytoys.lab SOA il y a donc possiblement un probleme dans le soa 
 
