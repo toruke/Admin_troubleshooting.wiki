@@ -18,3 +18,9 @@ on vois que le dhcp a bien donné sont adresse 192.168.0.1, le masque de sous r�
 
 >* quand je **ping www.google.com** on vois 
 ![image](https://github.com/user-attachments/assets/34933be0-2b08-4b80-8daf-b81e98003c0d)
+
+maintenant allons voir du coté de **wireshark** les requetes dns:
+
+![image](https://github.com/user-attachments/assets/73a6ea3a-28c7-47eb-ab1c-510e266e14a3)
+
+on vois dans les infos que la query a été refuser on peux donc dire que le resolver rejet la requetes du client probleme dans le named.conf du client
