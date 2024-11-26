@@ -15,6 +15,7 @@ maintenant allons voir du coté de **wireshark** les requetes dns:
 
 on vois dans les infos que la query a été refuser on peux donc dire que le resolver rejet la requetes du client probleme dans le named.conf du client
 
+>* quand on **dig www.google.com** on vois aussi l'erreur de refue de réponse 
 
 
 ## Description du problème :
