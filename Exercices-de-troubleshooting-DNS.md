@@ -1,10 +1,10 @@
 # Situation 1
 ## identification du problème :
-> l'utilisateur n'arrive pas a accéder au page www.google.com ni a www.woodytoys.lab il doit écrire lui meme l'adresse ip du site qu'il cherche.
+l'utilisateur n'arrive pas a accéder au page www.google.com ni a www.woodytoys.lab il doit écrire lui meme l'adresse ip du site qu'il cherche.
 
 ## Collecte des symptômes : 
 
->* quand je **ping www.google.com** on vois 
+* quand je **ping www.google.com** on vois 
 ![image](https://github.com/user-attachments/assets/34933be0-2b08-4b80-8daf-b81e98003c0d)
 maintenant allons voir du coté de **wireshark** les requetes dns:
 
@@ -13,11 +13,11 @@ maintenant allons voir du coté de **wireshark** les requetes dns:
 
 on vois dans les infos que la query a été refuser on peux donc dire que le resolver rejet la requetes du client probleme dans le named.conf du client
 
->* quand on **dig www.google.com** sur le client on vois aussi l'erreur de refue de réponse 
+quand on **dig www.google.com** sur le client on vois aussi l'erreur de refue de réponse 
 ![image](https://github.com/user-attachments/assets/31e0ecf7-6e41-4e2f-ae7e-84a4f1e03cd0)
 
 
->* si on utilise le **named-checkconf**sur le resolver il nous montre une erreur 
+si on utilise le **named-checkconf**sur le resolver il nous montre une erreur 
 ![image](https://github.com/user-attachments/assets/6f36511d-bd5f-458f-8e2f-dd72e48938e4)
 il manque les forward only;
 
