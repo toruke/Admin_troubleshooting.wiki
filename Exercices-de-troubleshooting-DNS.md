@@ -4,8 +4,6 @@
 
 ## Collecte des symptômes : 
 
-### symptome :
-
 >* quand je **ping www.google.com** on vois 
 ![image](https://github.com/user-attachments/assets/34933be0-2b08-4b80-8daf-b81e98003c0d)
 maintenant allons voir du coté de **wireshark** les requetes dns:
@@ -38,13 +36,19 @@ utiliser nano pour modifier l'erreur dans le named.conf ajouter le forward: only
 # Situation 2
 ## identification du problème :
 www.woodytoys.lab n'est pas accessible dans le réseau 
+
 ## Collecte des symptômes : 
+
 ont lance wireshark sur l'interface client
-si ont fait un dig www.woodytoys.lab on vois se si
+si ont fait un dig www.woodytoys.lab toujour sur le client on vois se si
 ![Capture d’écran du 2024-11-26 16-18-55](https://github.com/user-attachments/assets/0230d749-7018-440a-b075-25b578f8d9c2)
 on vois No such name A www.woodytoys.lab SOA il y a donc possiblement un probleme dans le soa 
+
 ## Description du problème :
+l'erreur est dans le soa ont a oublie d'ajouter le réseau 192.168.0.0/24 et dans le resolver il manque les forward : only
+
 ## Proposition de solution :
+modifier les fichiers de named.conf de soa et du résolver
 
 # Situation 3
 ## identification du problème :
