@@ -31,7 +31,9 @@ on vois dans les infos que la query a été refuser on peux donc dire que le res
 ## Description du problème :
 
 allons voir dans sont fichier de conf avec cat :
+
 ![image](https://github.com/user-attachments/assets/4179b495-c83a-4b06-9f08-adc3351cc02d)
+
 on vois que le allow-recursion a comme adresse du réseau 192.168.1.0/24 alors que l'adresse du réseau est 192.168.0.0/24
 
 ## Proposition de solution :
