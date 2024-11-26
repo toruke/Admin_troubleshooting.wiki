@@ -26,10 +26,12 @@ maintenant allons voir du coté de **wireshark** les requetes dns:
 
 on vois dans les infos que la query a été refuser on peux donc dire que le resolver rejet la requetes du client probleme dans le named.conf du client
 
+
+
+## Description du problème :
+
 allons voir dans sont fichier de conf avec cat :
 ![image](https://github.com/user-attachments/assets/4179b495-c83a-4b06-9f08-adc3351cc02d)
 on vois que le allow-recursion a comme adresse du réseau 192.168.1.0/24 alors que l'adresse du réseau est 192.168.0.0/24
 
-## Description du problème :
-
-## Proposition de solution 
+## Proposition de solution :
