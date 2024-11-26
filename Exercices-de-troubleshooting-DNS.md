@@ -35,3 +35,5 @@ allons voir dans sont fichier de conf avec cat :
 on vois que le allow-recursion a comme adresse du réseau 192.168.1.0/24 alors que l'adresse du réseau est 192.168.0.0/24
 
 ## Proposition de solution :
+
+utiliser nano pour modifier l'erreur dans le named.conf puis relancer le service avec **service named reload**
