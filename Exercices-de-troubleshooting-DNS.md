@@ -5,4 +5,4 @@
 ## Collecte des symptômes : 
 >* on regarde si on a une adresse ip avec ifconfig ou ip addr puis on va ping 8.8.8.8 pour le moment tout fonctionne 
 >* on va donc activer wireshark sur le pc du client pour voir si le dora est correct on va utiliser dhclient -r pour supprimer notre adresse et on va redemander avec dhclient on vois le dora s'effectuer 
-![image](https://github.com/user-attachments/assets/70786a08-fb86-49b2-9dbd-113dc5c44b53)
+![image](https://github.com/user-attachments/assets/1b9a58ea-a7ea-4b7e-aa75-b6fca8bd9bc7)
