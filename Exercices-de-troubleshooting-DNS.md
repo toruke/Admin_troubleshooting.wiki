@@ -4,7 +4,7 @@
 
 ## Collecte des symptômes : 
 
-### vrai symptome:
+###symptome:
 
 >* quand je **ping www.google.com** on vois 
 ![image](https://github.com/user-attachments/assets/34933be0-2b08-4b80-8daf-b81e98003c0d)
@@ -12,7 +12,6 @@ maintenant allons voir du coté de **wireshark** les requetes dns:
 
 ![image](https://github.com/user-attachments/assets/73a6ea3a-28c7-47eb-ab1c-510e266e14a3)
 ![image](https://github.com/user-attachments/assets/e876110b-fb26-4dc8-bc2e-93d33879768c)
-
 
 on vois dans les infos que la query a été refuser on peux donc dire que le resolver rejet la requetes du client probleme dans le named.conf du client
 
