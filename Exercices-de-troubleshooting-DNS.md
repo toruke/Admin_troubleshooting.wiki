@@ -21,5 +21,11 @@ on vois que le dhcp a bien donné sont adresse 192.168.0.1, le masque de sous r�
 maintenant allons voir du coté de **wireshark** les requetes dns:
 
 ![image](https://github.com/user-attachments/assets/73a6ea3a-28c7-47eb-ab1c-510e266e14a3)
+![image](https://github.com/user-attachments/assets/e876110b-fb26-4dc8-bc2e-93d33879768c)
+
 
 on vois dans les infos que la query a été refuser on peux donc dire que le resolver rejet la requetes du client probleme dans le named.conf du client
+
+allons voir dans sont fichier de conf avec cat :
+![image](https://github.com/user-attachments/assets/4179b495-c83a-4b06-9f08-adc3351cc02d)
+on vois que le allow-recursion a comme adresse du réseau 192.168.1.0/24 alors que l'adresse du réseau est 192.168.0.0/24
