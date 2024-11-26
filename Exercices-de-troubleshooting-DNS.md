@@ -37,7 +37,9 @@ utiliser nano pour modifier l'erreur dans le named.conf ajouter le forward: only
 
 # Situation 2
 ## identification du problème :
+www.woodytoys.lab n'est pas accessible dans le réseau 
 ## Collecte des symptômes : 
+
 ## Description du problème :
 ## Proposition de solution :
 
