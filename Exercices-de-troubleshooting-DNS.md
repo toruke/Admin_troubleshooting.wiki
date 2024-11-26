@@ -39,7 +39,10 @@ utiliser nano pour modifier l'erreur dans le named.conf ajouter le forward: only
 ## identification du problème :
 www.woodytoys.lab n'est pas accessible dans le réseau 
 ## Collecte des symptômes : 
-
+ont lance wireshark sur l'interface client
+si ont fait un dig www.woodytoys.lab on vois se si
+![Capture d’écran du 2024-11-26 16-18-55](https://github.com/user-attachments/assets/0230d749-7018-440a-b075-25b578f8d9c2)
+on vois No such name A www.woodytoys.lab SOA il y a donc possiblement un probleme dans le soa 
 ## Description du problème :
 ## Proposition de solution :
 
