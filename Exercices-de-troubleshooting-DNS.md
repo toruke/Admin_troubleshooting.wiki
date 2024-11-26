@@ -36,4 +36,4 @@ on vois que le allow-recursion a comme adresse du réseau 192.168.1.0/24 alors q
 
 ## Proposition de solution :
 
-utiliser nano pour modifier l'erreur dans le named.conf puis relancer le service avec **service named reload**
+utiliser nano pour modifier l'erreur dans le named.conf ajouter le forward: only & mettre la bonne adresse dans le allow-recursion puis relancer le service avec **service named reload**
