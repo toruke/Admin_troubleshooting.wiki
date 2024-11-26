@@ -4,16 +4,6 @@
 
 ## Collecte des symptômes : 
 
-### se qui fonctionne:
-
->* on regarde si on a une adresse ip avec **ifconfig** ou **ip addr** puis on va **ping 8.8.8.8** pour le moment tout fonctionne 
-
->* on va donc activer **wireshark** sur l'interface du pc du client pour voir si le dora est correct on va utiliser **dhclient -r** pour supprimer notre adresse et on va redemander avec **dhclient** on vois le dora s'effectuer 
-![image](https://github.com/user-attachments/assets/1b9a58ea-a7ea-4b7e-aa75-b6fca8bd9bc7)
-on va donc observer la partie ack se que le serveur va nous revoyer
-![image](https://github.com/user-attachments/assets/d31ec7ce-f505-4d52-ba2e-691797ec49a0)
-on vois que le dhcp a bien donné sont adresse 192.168.0.1, le masque de sous réseau /24 , la default-gateway 192.168.0.254, le nom de domain woodytoys.lab, et l'adresse du resolver 192.168.0.2
-
 ### vrai symptome:
 
 >* quand je **ping www.google.com** on vois 
