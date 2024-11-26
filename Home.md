@@ -1,0 +1,10 @@
+Welcome to the Admin_troubleshooting wiki!
+![Capture d’écran du 2024-11-26 02-25-12](https://github.com/user-attachments/assets/00887424-c9ac-43c0-9d90-c63e084e4c97)
+![Capture d’écran du 2024-11-26 02-18-56](https://github.com/user-attachments/assets/8301ee85-9da5-47c5-a6d8-de9a80edd6c1)
+![Capture d’écran du 2024-11-26 02-16-09](https://github.com/user-attachments/assets/8bc22950-0035-44be-a881-19d4ab6d0e73)
+![Capture d’écran du 2024-11-26 01-54-13](https://github.com/user-attachments/assets/5277d87e-2e41-4a70-85cc-3f631709bb28)
+![Capture d’écran du 2024-11-26 01-52-04](https://github.com/user-attachments/assets/700b9a3d-cbf7-43aa-a734-995a3adda26b)
+![Capture d’écran du 2024-11-26 01-49-35](https://github.com/user-attachments/assets/b2483ab4-3273-44cd-98ed-62d81402944a)
+![Capture d’écran du 2024-11-26 01-46-04](https://github.com/user-attachments/assets/b03f9c66-fd09-46e2-92ed-6289e68c25be)
+![Capture d’écran du 2024-11-25 22-47-40](https://github.com/user-attachments/assets/e9dae1fa-3852-434b-9a1f-d40f0be4ab1f)
+![Capture d’écran du 2024-11-25 22-51-15](https://github.com/user-attachments/assets/6a61ebad-7500-4fb2-8ae1-228baa38a02e)
