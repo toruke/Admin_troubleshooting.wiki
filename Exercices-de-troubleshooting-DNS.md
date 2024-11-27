@@ -4,7 +4,7 @@ l'utilisateur n'arrive pas a accéder au page www.google.com ni a www.woodytoys.
 
 ## Collecte des symptômes : 
 
-* quand je **ping www.google.com** on vois 
+quand je **ping www.google.com** on vois une erreur 
 ![image](https://github.com/user-attachments/assets/34933be0-2b08-4b80-8daf-b81e98003c0d)
 maintenant allons voir du coté de **wireshark** les requetes dns:
 
@@ -23,11 +23,11 @@ il manque les forward only;
 
 ## Description du problème :
 
-allons voir dans sont fichier de conf avec cat :
+allons voir dans sont fichier de conf avec la command cat :
 
 ![image](https://github.com/user-attachments/assets/4179b495-c83a-4b06-9f08-adc3351cc02d)
 
-on vois que le allow-recursion a comme adresse du réseau 192.168.1.0/24 alors que l'adresse du réseau est 192.168.0.0/24
+on vois que le allow-recursion a comme adresse du réseau 192.168.1.0/24 alors que l'adresse du réseau est 192.168.0.0/24 il va donc refuser les requetes dns car il vient d'un réseau non autoriser dans sa config
 
 ## Proposition de solution :
 
@@ -35,7 +35,7 @@ utiliser nano pour modifier l'erreur dans le named.conf ajouter le forward: only
 
 # Situation 2
 ## identification du problème :
-www.woodytoys.lab n'est pas accessible en gros l'utilisateur ne peux pas accéder le réseau intern 
+www.woodytoys.lab n'est pas accessible en gros l'utilisateur ne peux pas accéder le réseau intern car il est possible d'accèder a google avec un ping 
 
 ## Collecte des symptômes : 
 
@@ -45,7 +45,17 @@ si ont fait un dig www.woodytoys.lab toujour sur le client on vois se si
 ![image](https://github.com/user-attachments/assets/13789d2f-58ec-4407-a890-bf2e8e59ca2b)
 et sur wireshark
 ![Capture d’écran du 2024-11-26 16-18-55](https://github.com/user-attachments/assets/0230d749-7018-440a-b075-25b578f8d9c2)
-on vois No such name A www.woodytoys.lab SOA il y a donc possiblement un probleme dans le soa 
+on vois No such name A www.woodytoys.lab SOA il y a donc possiblement un probleme dans le soa ou dans sa zone allons voir sa 
+
+ici j'utilise le ps -A pour voir si le service fonctionne bien
+
+![image](https://github.com/user-attachments/assets/0dd1b0a9-8d80-4ee2-a98d-a552a4ab223d) 
+
+allons voir si le serveur donne accès a sont service sur les bon ports/adresse avec netstat -lntpu
+
+![image](https://github.com/user-attachments/assets/fa178300-8497-40b0-b0ee-63ec45453951)
+
+ici on vois qu'il y a un probleme car l'adresse qui est senser délivrer le service n'est pas bon il nous donne sont adresse de loopback.
 
 ## Description du problème :
 l'erreur est dans le soa ont a oublie d'ajouter le réseau 192.168.0.0/24 et dans le resolver il manque les forward : only
