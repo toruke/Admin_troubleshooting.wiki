@@ -103,25 +103,21 @@ Le client ne parvient pas à accéder au réseau interne mais peut accéder à d
 
 3. dig sur le resolver renvoie une réponse incorrecte :
 
-![image](https://github.com/user-attachments/assets/85904cd0-ebdb-439a-b5a0-9e588c628306)
+![image](https://github.com/user-attachments/assets/ca781f77-9356-4d80-a0bc-0ea87e7ff645)
 
 Alors que dig sur le SOA montre une réponse correcte :
 
-![image](https://github.com/user-attachments/assets/ca781f77-9356-4d80-a0bc-0ea87e7ff645)
-
-4. En inspectant le fichier named.conf :
-
 ![image](https://github.com/user-attachments/assets/1bafb14c-98c9-4040-ae03-28d132be5893)
 
-La configuration de la zone manque l’instruction type forward;.
 
 ## Description du problème :
 
-le probleme se trouve sur le resolver on va donc faire un cat sur le named.conf
+
+En inspectant le fichier named.conf :
 
 ![image](https://github.com/user-attachments/assets/bcb362b6-561e-4871-af4d-2b2e1de30812)
 
-on vois qu'il manque les zone type : forward dans le fichier named.conf
+La configuration de la zone manque l’instruction type forward;.
 
 ## Proposition de solution :
 
