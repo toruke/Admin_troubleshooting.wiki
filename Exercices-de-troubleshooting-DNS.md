@@ -95,6 +95,9 @@ on vois que l'adresse est bonne et que le port utiliser est bien le 53
 
 ![image](https://github.com/user-attachments/assets/85904cd0-ebdb-439a-b5a0-9e588c628306)
 
+si on fait un dig on peu observer
+
+![image](https://github.com/user-attachments/assets/c3d69b7e-975b-4e0a-9dfe-380df5a676c2)
 
 
 ## Description du problème :
