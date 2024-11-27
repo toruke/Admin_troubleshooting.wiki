@@ -99,9 +99,19 @@ si on fait un dig sur le resolver on n'a pas une bonne réponse
 
 ![image](https://github.com/user-attachments/assets/ca781f77-9356-4d80-a0bc-0ea87e7ff645)
 
-si on fait un dig sur le soa on 
+si on fait un dig sur le soa on vois une bonne réponse du serveur
 
 ![image](https://github.com/user-attachments/assets/1bafb14c-98c9-4040-ae03-28d132be5893)
 
+
 ## Description du problème :
+
+le probleme se trouve sur le resolver on va donc faire un cat sur le named.conf
+
+![image](https://github.com/user-attachments/assets/bcb362b6-561e-4871-af4d-2b2e1de30812)
+
+on vois qu'il manque les zone type : forward dans le fichier named.conf
+
 ## Proposition de solution :
+
+ecrire dans le fichier named.conf pour corriger cette erreur et pouvoir utiliser le réseau
