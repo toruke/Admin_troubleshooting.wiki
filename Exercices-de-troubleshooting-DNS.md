@@ -101,5 +101,7 @@ si on fait un dig sur le resolver on n'a pas une bonne réponse
 
 si on fait un dig sur le soa on 
 
+![image](https://github.com/user-attachments/assets/1bafb14c-98c9-4040-ae03-28d132be5893)
+
 ## Description du problème :
 ## Proposition de solution :
