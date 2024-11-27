@@ -21,9 +21,11 @@ si on utilise le **named-checkconf** sur le resolver il nous montre une erreur
 ![image](https://github.com/user-attachments/assets/6f36511d-bd5f-458f-8e2f-dd72e48938e4)
 il manque les forward only;
 
+
+
 ## Description du problème :
 
-allons voir dans sont fichier de conf avec la command cat :
+allons voir dans sont fichier de conf avec la command cat la ou se trouve l'erreur:
 
 ![image](https://github.com/user-attachments/assets/4179b495-c83a-4b06-9f08-adc3351cc02d)
 
@@ -55,13 +57,23 @@ allons voir si le serveur donne accès a sont service sur les bon ports/adresse 
 
 ![image](https://github.com/user-attachments/assets/fa178300-8497-40b0-b0ee-63ec45453951)
 
-ici on vois qu'il y a un probleme car l'adresse qui est senser délivrer le service n'est pas bon il nous donne sont adresse de loopback.
+ici on vois qu'il y a un probleme car l'adresse qui est senser délivrer le service n'est pas bonne il nous donne sont adresse de loopback.
+
+
 
 ## Description du problème :
-l'erreur est dans le soa ont a oublie d'ajouter le réseau 192.168.0.0/24 et dans le resolver il manque les forward : only
+
+on va cat sur le fichier named.conf pour voir 
+
+![image](https://github.com/user-attachments/assets/04ca6a39-24f0-470b-8e34-4f97c23d469b)
+
+on vois que le zone lisen-on il n'y a que l'adresse de la loopback se qui explique le probleme dans le netstat
+
+se qui explique pourquoi le soa ne pouvais pas répondre au resolver car il n'était pas autoriser
 
 ## Proposition de solution :
-modifier les fichiers de named.conf de soa et du résolver
+
+modifier le fichiers du soa nano named.conf et redémarrer le service avec service named  reload (pour etre sur on peux aussi faire un dhclient -r & dhclient meme si je pense que sela n'est pas necessaire dans notre cas)
 
 # Situation 3
 ## identification du problème :
