@@ -77,6 +77,25 @@ modifier le fichiers du soa nano named.conf et redémarrer le service avec servi
 
 # Situation 3
 ## identification du problème :
+
+le client n'arrive pas a accèder au réseau intern mais arrive a accèder a par exemple www.google.com
+
 ## Collecte des symptômes : 
+
+on lance wireshark sur l'interface du client
+et on va ping www.woodytoys.lab
+
+![image](https://github.com/user-attachments/assets/a6fb8986-4654-4ce6-b818-3b5dd19e3382)
+
+on vois les même erreurs que précédament on va donc revérifier les procéssus lancer sur le serveur avec ps -A
+
+![image](https://github.com/user-attachments/assets/1540fdc4-8887-4582-8350-2c3b3b08ec5c)
+
+on vois que l'adresse est bonne et que le port utiliser est bien le 53 
+
+![image](https://github.com/user-attachments/assets/85904cd0-ebdb-439a-b5a0-9e588c628306)
+
+
+
 ## Description du problème :
 ## Proposition de solution :
