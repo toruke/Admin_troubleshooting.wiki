@@ -60,7 +60,6 @@ L'utilisateur ne peut pas accéder au site www.woodytoys.lab sur le réseau inte
 1. Analyse avec Wireshark :
 Si l'on exécute un dig [www.woodytoys.lab](http://www.woodytoys.lab/), on observe :
 
-![image](https://github.com/user-attachments/assets/13789d2f-58ec-4407-a890-bf2e8e59ca2b)
 ![Capture d’écran du 2024-11-26 16-18-55](https://github.com/user-attachments/assets/0230d749-7018-440a-b075-25b578f8d9c2)
 
 * La réponse contient : No such name A [www.woodytoys.lab](http://www.woodytoys.lab/) SOA.
