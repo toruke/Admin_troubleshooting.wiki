@@ -8,13 +8,13 @@ benjamin/
 
 L'utilisateur n'arrive pas à accéder aux pages www.google.com ni www.woodytoys.lab. Il doit entrer manuellement l'adresse IP des sites qu'il souhaite visiter.
 
-## Collecte des symptômes : 
-
 1. Quand on effectue un ping [www.google.com](http://www.google.com/), une erreur est affichée :
 
 ![image](https://github.com/user-attachments/assets/34933be0-2b08-4b80-8daf-b81e98003c0d)
 
-2. En analysant les requêtes DNS avec Wireshark sur l'interface client, on remarque que :
+## Collecte des symptômes : 
+
+1. En analysant les requêtes DNS avec Wireshark sur l'interface client, on remarque que :
 
 ![image](https://github.com/user-attachments/assets/73a6ea3a-28c7-47eb-ab1c-510e266e14a3)
 
@@ -22,11 +22,11 @@ L'utilisateur n'arrive pas à accéder aux pages www.google.com ni www.woodytoys
 
 Les requêtes DNS sont refusées. Cela indique que le resolver rejette les requêtes du client, probablement à cause d’une erreur dans le fichier named.conf.
 
-3. Un test avec dig [www.google.com](http://www.google.com/) montre également une erreur de recursion:
+2. Un test avec dig [www.google.com](http://www.google.com/) montre également une erreur de recursion:
 
 ![image](https://github.com/user-attachments/assets/31e0ecf7-6e41-4e2f-ae7e-84a4f1e03cd0)
 
-4. En exécutant named-checkconf sur le resolver, une erreur est signalée :
+3. En exécutant named-checkconf sur le resolver, une erreur est signalée :
 
 ![image](https://github.com/user-attachments/assets/6f36511d-bd5f-458f-8e2f-dd72e48938e4)
 
