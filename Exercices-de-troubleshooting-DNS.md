@@ -102,21 +102,27 @@ Le client ne parvient pas à accéder au réseau interne mais peut accéder à d
 
 ![image](https://github.com/user-attachments/assets/a6fb8986-4654-4ce6-b818-3b5dd19e3382)
 
-on va vérifier que le service fonctionne bien sur le soa:
+2. on va vérifier que le service fonctionne bien sur le soa:
 
-![image](https://github.com/user-attachments/assets/8ccad5a9-a735-47f5-86f8-e3f5eb0a19be)
+![Capture d’écran du 2024-11-27 02-42-42](https://github.com/user-attachments/assets/08326d64-b5c8-415f-8c06-960d7d4f6e1a)
 
-2. dig sur le resolver renvoie une réponse incorrecte :
+3. vérifion que les ports et les adresses sont bonne avec la command netstat -lntpu
+
+![image](https://github.com/user-attachments/assets/23fa1087-ba1d-49f3-96ee-7ddb22ff990c)
+
+on vois qu'il n'y a rien sur le soa allons voir sur le resolver .
+
+4. dig sur le resolver renvoie une réponse incorrecte :
 
 ![image](https://github.com/user-attachments/assets/ca781f77-9356-4d80-a0bc-0ea87e7ff645)
 
 Alors que dig sur le SOA montre une réponse correcte :
 
 ![image](https://github.com/user-attachments/assets/1bafb14c-98c9-4040-ae03-28d132be5893)
-
+ 
+on vois que le probleme viens bien du resolver 
 
 ## Description du problème :
-
 
 En inspectant le fichier named.conf du resolver:
 
