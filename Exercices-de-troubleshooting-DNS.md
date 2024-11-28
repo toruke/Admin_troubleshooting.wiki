@@ -14,7 +14,7 @@ L'utilisateur n'arrive pas à accéder aux pages www.google.com ni www.woodytoys
 
 ![image](https://github.com/user-attachments/assets/34933be0-2b08-4b80-8daf-b81e98003c0d)
 
-2. En analysant les requêtes DNS avec Wireshark, on remarque que :
+2. En analysant les requêtes DNS avec Wireshark sur l'interface client, on remarque que :
 
 ![image](https://github.com/user-attachments/assets/73a6ea3a-28c7-47eb-ab1c-510e266e14a3)
 
@@ -22,7 +22,7 @@ L'utilisateur n'arrive pas à accéder aux pages www.google.com ni www.woodytoys
 
 Les requêtes DNS sont refusées. Cela indique que le resolver rejette les requêtes du client, probablement à cause d’une erreur dans le fichier named.conf.
 
-3. Un test avec dig [www.google.com](http://www.google.com/) montre également une erreur de refus de réponse :
+3. Un test avec dig [www.google.com](http://www.google.com/) montre également une erreur de recursion:
 
 ![image](https://github.com/user-attachments/assets/31e0ecf7-6e41-4e2f-ae7e-84a4f1e03cd0)
 
@@ -38,7 +38,7 @@ En inspectant le fichier de configuration avec cat, on remarque :
 
 ![image](https://github.com/user-attachments/assets/4179b495-c83a-4b06-9f08-adc3351cc02d)
 
-* La directive allow-recursion est configurée avec l’adresse réseau 192.168.1.0/24. Cependant, l’adresse correcte du réseau est 192.168.0.0/24. Cela cause un rejet des requêtes provenant d’un réseau non autorisé.
+* La directive allow-recursion est configurée avec l’adresse réseau 192.168.1.0/24. Cependant, l’adresse correcte du réseau est 192.168.0.0/24. Cela cause un rejet des requêtes provenant d’un réseau non autorisé. se qui explique les erreurs rencontrer avec la trace wireshark ou le dig 
 
 ## Proposition de solution :
 
