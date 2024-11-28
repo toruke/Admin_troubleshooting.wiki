@@ -102,6 +102,10 @@ Le client ne parvient pas à accéder au réseau interne mais peut accéder à d
 
 ![image](https://github.com/user-attachments/assets/a6fb8986-4654-4ce6-b818-3b5dd19e3382)
 
+on va vérifier que le service fonctionne bien sur le soa:
+
+![image](https://github.com/user-attachments/assets/8ccad5a9-a735-47f5-86f8-e3f5eb0a19be)
+
 2. dig sur le resolver renvoie une réponse incorrecte :
 
 ![image](https://github.com/user-attachments/assets/ca781f77-9356-4d80-a0bc-0ea87e7ff645)
