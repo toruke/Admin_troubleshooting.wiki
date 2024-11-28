@@ -102,12 +102,7 @@ Le client ne parvient pas à accéder au réseau interne mais peut accéder à d
 
 ![image](https://github.com/user-attachments/assets/a6fb8986-4654-4ce6-b818-3b5dd19e3382)
 
-
-2. Vérification des processus avec ps -A confirme que le port 53 est actif et configuré correctement :
-
-![image](https://github.com/user-attachments/assets/1540fdc4-8887-4582-8350-2c3b3b08ec5c)
-
-3. dig sur le resolver renvoie une réponse incorrecte :
+2. dig sur le resolver renvoie une réponse incorrecte :
 
 ![image](https://github.com/user-attachments/assets/ca781f77-9356-4d80-a0bc-0ea87e7ff645)
 
@@ -119,7 +114,7 @@ Alors que dig sur le SOA montre une réponse correcte :
 ## Description du problème :
 
 
-En inspectant le fichier named.conf :
+En inspectant le fichier named.conf du resolver:
 
 ![image](https://github.com/user-attachments/assets/bcb362b6-561e-4871-af4d-2b2e1de30812)
 
