@@ -69,10 +69,12 @@ Si l'on exécute un dig [www.woodytoys.lab](http://www.woodytoys.lab/), on obser
 2. Vérification des processus actifs avec ps -A :
 
 ![image](https://github.com/user-attachments/assets/0dd1b0a9-8d80-4ee2-a98d-a552a4ab223d) 
+
 3. Vérification des ports avec netstat -lntpu :
 
 ![image](https://github.com/user-attachments/assets/fa178300-8497-40b0-b0ee-63ec45453951)
 
+le port 53 est bien utiliser mais
 L’adresse configurée est celle de la boucle locale (127.0.0.1) au lieu de l’adresse réseau publique.
 
 
