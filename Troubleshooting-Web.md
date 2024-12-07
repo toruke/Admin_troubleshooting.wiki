@@ -9,4 +9,4 @@ benjamin/
 
 ![Capture d’écran du 2024-12-07 12-41-51](https://github.com/user-attachments/assets/fb1bd386-52bc-44b1-aef3-0ca19f18f925)
 
- ici ont nous invite a regarder les logs du serveur
+ ici ont nous invite a regarder les logs du www
