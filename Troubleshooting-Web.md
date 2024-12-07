@@ -48,3 +48,8 @@ allons regarder sa config
 * en utilisant la command apache2ctl -S pour vérifier les VirtualHosts configurés 
 
 ![image](https://github.com/user-attachments/assets/4c2a6fa6-a591-4077-ba62-8129947e07da)
+
+on vois que les pages sont accèsible mais que sur des ports spécifique 80 ou 8000 vont nous donnée pour le ports 80 que les pages www et 8000 que la pages blog
+
+![image](https://github.com/user-attachments/assets/478a63e4-0095-46d6-b974-d40b8dd28ea4)
+![image](https://github.com/user-attachments/assets/5a2f26b7-8ffa-4b29-b6be-198f38641333)
