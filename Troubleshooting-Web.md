@@ -49,7 +49,7 @@ allons regarder sa config
 
 ![image](https://github.com/user-attachments/assets/4c2a6fa6-a591-4077-ba62-8129947e07da)
 
-## Description du problème 
+## Description du problème :
 
 on vois que les pages sont accèsible mais que sur des ports spécifique 80 ou 8000 vont nous donnée pour le ports 80 que les pages www et 8000 que la pages blog
 
@@ -60,5 +60,8 @@ l'erreur provient du fichier de configuration blog-woodytoys-lab.conf
 
 ![image](https://github.com/user-attachments/assets/b1ff607c-2d14-483a-b7b7-3956ad0aaf1e)
 
-## Proposition de solution
+## Proposition de solution :
 
+changer le ports du ficher blog-woodytoys-lab.conf et relancer le serveur avec la command service apache2 reload
+![image](https://github.com/user-attachments/assets/6240a133-c4b1-4e3f-bda3-6c8a5fa96a28)
+![image](https://github.com/user-attachments/assets/e3e36cc7-52f5-4efe-818d-a24a13278be9)
