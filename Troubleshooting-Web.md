@@ -90,6 +90,15 @@ ont vois bien qu'il y a un probleme sur le site www on vois 404 comme erreur, l'
 
 ![image](https://github.com/user-attachments/assets/feafa64b-4fb9-456d-9592-f947e7db108d)
 
+on vois qu'il n'y a pas de problème au niveau du soa et du resolver 
+
+* regardon se qu'il se passe au niveau de wireshark sur le client directeur : 
+
+![image](https://github.com/user-attachments/assets/47cf0589-4ddf-450c-9ddc-8b43d21eb333)
+
+on vois que la page n'est pas trouver il y a donc bien une erreur au niveau du serveur www
+
+* 
 
 ## Description du problème :
 
