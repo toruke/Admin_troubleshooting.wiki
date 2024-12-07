@@ -71,3 +71,12 @@ changer le ports du ficher blog-woodytoys-lab.conf et relancer le serveur avec l
 
 
 
+# Situation 2 : 
+
+## Identification du problème :
+
+## Collecte des symptômes :
+
+## Description du problème :
+
+## Proposition de solution :
