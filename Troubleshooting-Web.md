@@ -63,5 +63,6 @@ l'erreur provient du fichier de configuration blog-woodytoys-lab.conf
 ## Proposition de solution :
 
 changer le ports du ficher blog-woodytoys-lab.conf et relancer le serveur avec la command service apache2 reload
+
 ![image](https://github.com/user-attachments/assets/6240a133-c4b1-4e3f-bda3-6c8a5fa96a28)
 ![image](https://github.com/user-attachments/assets/e3e36cc7-52f5-4efe-818d-a24a13278be9)
