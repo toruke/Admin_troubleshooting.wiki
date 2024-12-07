@@ -1,5 +1,8 @@
 _**Arens/benjamin/12.24/2TM1**_
 
+* <[Situation 1](https://github.com/toruke/Admin_troubleshooting/wiki/Troubleshooting-Web/_edit#situation-1-)>
+* 
+
 _**/simon/12.24/2TL2**_
 
 # Situation 1 : 
