@@ -104,9 +104,12 @@ on vois que la page n'est pas trouver il y a donc bien une erreur au niveau du s
 
 pas de réel anomalye ici 
 
-* 
+* on va utiliser la command apache2ctl -S pour vérifier les VirtualHosts configurés
+
 ![image](https://github.com/user-attachments/assets/7ed9c482-ee5b-4339-8b37-45abff272389)
  
+on vois un truc bizarre dans le partie VirtualHosts 
+
 ## Description du problème :
 
 ## Proposition de solution :
