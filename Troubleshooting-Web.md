@@ -2,6 +2,8 @@ _**Arens/benjamin/12.24/2TM1**_
 
 _**/simon/12.24/2TL2**_
 
+# Situation 1 : 
+
 ## Identification du problème :
 
 * on arrive sur la page www : 
@@ -66,3 +68,6 @@ changer le ports du ficher blog-woodytoys-lab.conf et relancer le serveur avec l
 
 ![image](https://github.com/user-attachments/assets/6240a133-c4b1-4e3f-bda3-6c8a5fa96a28)
 ![image](https://github.com/user-attachments/assets/e3e36cc7-52f5-4efe-818d-a24a13278be9)
+
+
+
