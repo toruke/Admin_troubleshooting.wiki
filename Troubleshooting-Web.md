@@ -37,5 +37,14 @@ essayons d'accéder au site via le port 8000
 ![image](https://github.com/user-attachments/assets/d9c4adf8-cd17-4818-a499-786aaea62457)
 ![image](https://github.com/user-attachments/assets/88b460f4-5bd5-423d-a22d-dee7dd6ec44d)
 
-* on vois qu'on arrive a accédée au site j'imagine que sa doit etre le port qui n'est pas bien configurer et donc ont n'arrive pas a accéder au site web blog sans préciser le port
+on vois qu'on arrive a accédée au site j'imagine que sa doit etre le port qui n'est pas bien configurer et donc ont n'arrive pas a accéder au site web blog sans préciser le port
 
+* en faisant un ps -A on voit qu'on a 7 service lancer pour apache2 normalement y en a 3 pour un serveur apache2 
+
+![image](https://github.com/user-attachments/assets/564e2077-cf4d-40b0-a170-e7248d9e1ddc)
+
+allons regarder sa config 
+
+* en utilisant la command apache2ctl -S pour vérifier les VirtualHosts configurés 
+
+![image](https://github.com/user-attachments/assets/4c2a6fa6-a591-4077-ba62-8129947e07da)
