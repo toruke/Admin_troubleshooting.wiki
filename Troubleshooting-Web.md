@@ -98,8 +98,15 @@ on vois qu'il n'y a pas de problème au niveau du soa et du resolver
 
 on vois que la page n'est pas trouver il y a donc bien une erreur au niveau du serveur www
 
-* 
+* on va regarder si tout les ports sont bien ouvert et si tout le monde peux accéder au serveur grace a la command netstat -lntp : 
 
+![image](https://github.com/user-attachments/assets/e9d33c5d-d85e-489e-a028-1ff5ba1bb47d)
+
+pas de réel anomalye ici 
+
+* 
+![image](https://github.com/user-attachments/assets/7ed9c482-ee5b-4339-8b37-45abff272389)
+ 
 ## Description du problème :
 
 ## Proposition de solution :
