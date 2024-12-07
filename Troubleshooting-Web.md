@@ -2,7 +2,7 @@ _**Arens/benjamin/12.24/2TM1**_
 
 _**/simon/12.24/2TL2**_
 
-## identification du problème :
+## Identification du problème :
 
 * on arrive sur la page www : 
 
