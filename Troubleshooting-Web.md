@@ -1,8 +1,6 @@
-_**Arens/
-benjamin/
-27.11.24/
-2TM1**_
+_**Arens/benjamin/12.24/2TM1**_
 
+_**/simon/12.24/2TL2**_
 
 ## identification du problème :
 
@@ -15,3 +13,21 @@ benjamin/
 
 ![image](https://github.com/user-attachments/assets/7673c385-5bc8-48b0-947d-41f63d41ddfc)
 ![image](https://github.com/user-attachments/assets/2b922c7e-15c6-40fd-8bf8-bc19bec292e7)
+
+il y a l'air d'avoir un probleme pour joindre la page blog 
+
+## Collecte des symptômes :
+
+* utilison wireshark pour voir si tout va bien quand ont essaye de joindre la page (lancer le directeur le client):
+
+![image](https://github.com/user-attachments/assets/172a8715-7520-49db-a57c-ad0f8b577a1b)
+
+le wireshark nous montre que le comportement du soa a l'air d'étre bon 
+
+* on vois une anomalie ici car ont envoie bien une requetes get pour avoir la page blog mais il nous renvoie la page www:
+
+![image](https://github.com/user-attachments/assets/2b9cb9f8-9692-4ab4-a620-c3e10f4903d6)
+
+* faison unn netstat -lntp pour voir se qu'il y a d'ouvert sur la machine :
+
+![image](https://github.com/user-attachments/assets/57870455-fc90-4c2d-a6ca-d8c1cb1ef943)
