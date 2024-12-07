@@ -78,7 +78,15 @@ changer le ports du ficher blog-woodytoys-lab.conf et relancer le serveur avec l
 
 ## Identification du problème :
 
+* on va vérifier que le probleme est présent sur le site www.woodytoys.lab avec links 
+
+![image](https://github.com/user-attachments/assets/89fcade8-ab9a-43bc-a778-68dbc23e6375)
+
+ont vois bien qu'il y a un probleme sur le site www on vois 404 comme erreur, l'erreur 404 signale que la ressource demandée, généralement une page Web n'a pas été trouvée.
+
 ## Collecte des symptômes :
+
+
 
 ## Description du problème :
 
