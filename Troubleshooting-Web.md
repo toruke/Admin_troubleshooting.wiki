@@ -86,6 +86,9 @@ ont vois bien qu'il y a un probleme sur le site www on vois 404 comme erreur, l'
 
 ## Collecte des symptômes :
 
+* utilison la command dig qui nous permet d'intérroger les serveurs DNS et d'avoir des informations utile pour le diagnostique :
+
+![image](https://github.com/user-attachments/assets/feafa64b-4fb9-456d-9592-f947e7db108d)
 
 
 ## Description du problème :
