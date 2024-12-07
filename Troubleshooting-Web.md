@@ -5,21 +5,13 @@ benjamin/
 
 
 ## identification du problème :
-* en lancent tout les services du réseau on remaque que le serveur www apache ne veux pas se lancer 
 
-![Capture d’écran du 2024-12-07 12-41-51](https://github.com/user-attachments/assets/fb1bd386-52bc-44b1-aef3-0ca19f18f925)
+* on arrive sur la page www : 
 
-## Collecte des symptômes
-* ici ont nous invite a regarder les logs du www et aussi on a une erreur relative a MPM 
+![image](https://github.com/user-attachments/assets/aa3fe1f9-4358-4dbc-9983-ff73c514feca)
+![image](https://github.com/user-attachments/assets/af49ff37-3f9b-4bd6-bc5d-306ad88cd792)
 
+* par contre la page blog n'a pas l'air d'etre accessible ou n'existe pas
 
-![image](https://github.com/user-attachments/assets/34298ba8-e462-44a3-bddd-395f30c7233b)
-
-on va voir dans les logs mais rien n'a été mis a jour 
-
-
-* je vais voir sur le site d'apache c'est quoi mpm 
-
-![image](https://github.com/user-attachments/assets/62b1c389-5234-4833-bc99-14d197ffc100)
-
-en relisant le cours on vois que c'est quand meme utilse de regarder les instruction :)
+![image](https://github.com/user-attachments/assets/7673c385-5bc8-48b0-947d-41f63d41ddfc)
+![image](https://github.com/user-attachments/assets/2b922c7e-15c6-40fd-8bf8-bc19bec292e7)
