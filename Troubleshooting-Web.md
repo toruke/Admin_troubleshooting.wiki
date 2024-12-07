@@ -18,6 +18,8 @@ benjamin/
 on va voir dans les logs mais rien n'a été mis a jour 
 
 
-je vais voir sur le site d'apache c'est quoi mpm 
+* je vais voir sur le site d'apache c'est quoi mpm 
 
 ![image](https://github.com/user-attachments/assets/62b1c389-5234-4833-bc99-14d197ffc100)
+
+en relisant le cours on vois que c'est quand meme utilse de regarder les instruction :)
