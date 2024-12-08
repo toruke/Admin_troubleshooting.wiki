@@ -9,46 +9,46 @@ _**Dierickx/simon/12.24/2TL2**_
 
 ## Identification du problème :
 
-* on arrive sur la page www : 
+* On utilise links sur le client. La commande lancée est links http://www.woodytoys.lab, et on arrive bien sur la page "www":
 
 ![image](https://github.com/user-attachments/assets/aa3fe1f9-4358-4dbc-9983-ff73c514feca)
 ![image](https://github.com/user-attachments/assets/af49ff37-3f9b-4bd6-bc5d-306ad88cd792)
 
-* par contre la page blog n'a pas l'air d'etre accessible ou n'existe pas
+* Par contre, la page "blog" ne semble pas accessible ou n'existe pas lorsque l'on tape la commande http://blog.woodytoys.lab.
 
 ![image](https://github.com/user-attachments/assets/7673c385-5bc8-48b0-947d-41f63d41ddfc)
 ![image](https://github.com/user-attachments/assets/2b922c7e-15c6-40fd-8bf8-bc19bec292e7)
 
-il y a l'air d'avoir un probleme pour joindre la page blog 
+Il semble y avoir un problème pour accéder à la page "blog".
 
 ## Collecte des symptômes :
 
-* utilison wireshark pour voir si tout va bien quand ont essaye de joindre la page (lancer le directeur le client):
+* Utilisons Wireshark pour vérifier si tout va bien lorsque l'on essaie d'accéder à la page (lancer depuis le client).
 
 ![image](https://github.com/user-attachments/assets/172a8715-7520-49db-a57c-ad0f8b577a1b)
 
-le wireshark nous montre que le comportement du soa a l'air d'étre bon 
+Wireshark montre que le comportement du SOA semble correct.
 
-* on vois une anomalie ici car ont envoie bien une requetes get pour avoir la page blog mais il nous renvoie la page www:
+* On remarque une anomalie ici : on envoie bien une requête GET pour obtenir la page "blog", mais le serveur nous renvoie la page "www".
 
 ![image](https://github.com/user-attachments/assets/2b9cb9f8-9692-4ab4-a620-c3e10f4903d6)
 
-* faison unn netstat -lntp pour voir se qu'il y a d'ouvert sur la machine :
+* Utilison la commande netstat -lntp pour voir ce qui est ouvert sur la machine.
 
 ![image](https://github.com/user-attachments/assets/57870455-fc90-4c2d-a6ca-d8c1cb1ef943)
 
-essayons d'accéder au site via le port 8000
+Essayons d'accéder au site via le port 8000.
 
 ![image](https://github.com/user-attachments/assets/d9c4adf8-cd17-4818-a499-786aaea62457)
 ![image](https://github.com/user-attachments/assets/88b460f4-5bd5-423d-a22d-dee7dd6ec44d)
 
-on vois qu'on arrive a accédée au site j'imagine que sa doit etre le port qui n'est pas bien configurer et donc ont n'arrive pas a accéder au site web blog sans préciser le port
+On voit qu'on arrive à accéder au site. J'imagine que le problème vient d'une mauvaise configuration du port, ce qui empêche d'accéder au site "blog" sans préciser le port.
 
-* en faisant un ps -A on voit qu'on a 7 service lancer pour apache2 normalement y en a 3 pour un serveur apache2 
+* En faisant un ps -A, on constate qu'il y a 7 services lancés pour Apache2. 
 
 ![image](https://github.com/user-attachments/assets/564e2077-cf4d-40b0-a170-e7248d9e1ddc)
 
-allons regarder sa config 
+allons regarder sa config -------------------
 
 * en utilisant la command apache2ctl -S pour vérifier les VirtualHosts configurés 
 
