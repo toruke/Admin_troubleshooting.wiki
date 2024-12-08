@@ -125,3 +125,7 @@ l'erreur viens donc du fichier de configuration et le serveur va chercher une pa
 modifier le fichier www-woodytoys.lab.conf et soit supprimer la ligne DirectoryIndex home.html par DirectoryIndex index.html ou directement supprimer la ligne .
 
 puis relancer le serveur apache
+
+![image](https://github.com/user-attachments/assets/1962ba0e-fc9f-40a3-b488-ead7547c76f3)
+![image](https://github.com/user-attachments/assets/f63bce8a-b134-47e0-b876-93b761ffe2ba)
+ voila !
