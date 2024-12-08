@@ -72,54 +72,53 @@ Changeons le port dans le fichier blog-woodytoys-lab.conf et relançons le serve
 
 ## Identification du problème :
 
-* on va vérifier que le probleme est présent sur le site www.woodytoys.lab avec links 
+* Vérifions si le problème est présent sur le site www.woodytoys.lab avec links sur le poste client.
 
 ![image](https://github.com/user-attachments/assets/89fcade8-ab9a-43bc-a778-68dbc23e6375)
 
-ont vois bien qu'il y a un probleme sur le site www on vois 404 comme erreur, l'erreur 404 signale que la ressource demandée, généralement une page Web n'a pas été trouvée.
+On voit bien qu'il y a un problème sur le site www. On obtient une erreur 404, qui signifie que la ressource demandée, généralement une page web, n'a pas été trouvée.
 
 ## Collecte des symptômes :
 
-* utilison la command dig qui nous permet d'intérroger les serveurs DNS et d'avoir des informations utile pour le diagnostique :
+* Utilisons la commande dig, qui nous permet d'interroger les serveurs DNS et d'obtenir des informations utiles pour le diagnostic.
 
 ![image](https://github.com/user-attachments/assets/feafa64b-4fb9-456d-9592-f947e7db108d)
 
-on vois qu'il n'y a pas de problème au niveau du soa et du resolver 
+On voit qu'il n'y a pas de problème au niveau du SOA et du resolver.
 
-* regardon se qu'il se passe au niveau de wireshark sur le client directeur : 
+* Regardons ce qu'il se passe au niveau de Wireshark sur le client directeur.
 
 ![image](https://github.com/user-attachments/assets/47cf0589-4ddf-450c-9ddc-8b43d21eb333)
 
-on vois que la page n'est pas trouver il y a donc bien une erreur au niveau du serveur www
+On voit que la page n'est pas trouvée, il y a donc bien une erreur au niveau du serveur www.
 
-* on va regarder si tout les ports sont bien ouvert et si tout le monde peux accéder au serveur grace a la command netstat -lntp : 
+* Regardons si tous les ports sont bien ouverts et si tout le monde peut accéder au serveur grâce à la commande netstat -lntp.
 
 ![image](https://github.com/user-attachments/assets/e9d33c5d-d85e-489e-a028-1ff5ba1bb47d)
 
-pas de réel anomalye ici 
+Aucune anomalie réelle ici.
 
-* on va utiliser la command apache2ctl -S pour vérifier les VirtualHosts configurés
+* Utilisons la commande apache2ctl -S pour vérifier les VirtualHosts configurés.
 
 ![image](https://github.com/user-attachments/assets/7ed9c482-ee5b-4339-8b37-45abff272389)
  
-on vois rien de très concluent 
+On ne voit rien de très concluant.
 
-* regardons si tout va bien dans le fichier de configuration de www : 
+* Regardons si tout va bien dans le fichier de configuration de www.
 
 ![image](https://github.com/user-attachments/assets/07bc28e4-b22f-4262-9d23-8edea4a44827)
 
-ici sur la ligne DirectoryIndex home.html va chercher home.html mais le problème c'est que le fichier n'existe pas donc il va nous renvoyer une erreur 404 
+Ici, sur la ligne DirectoryIndex home.html, il cherche home.html, mais le problème est que le fichier n'existe pas, ce qui entraîne une erreur 404.
 
 ## Description du problème :
 
-l'erreur viens donc du fichier de configuration et le serveur va chercher une pages html qui n'exite pas et va donc retourner l'erreur 404 sur links 
+L'erreur vient donc du fichier de configuration, où le serveur cherche une page HTML qui n'existe pas, ce qui entraîne l'erreur 404 sur links.
 
 ## Proposition de solution :
 
-modifier le fichier www-woodytoys.lab.conf et soit supprimer la ligne DirectoryIndex home.html par DirectoryIndex index.html ou directement supprimer la ligne .
+Modifions le fichier www-woodytoys.lab.conf en supprimant la ligne DirectoryIndex home.html pour la remplacer par DirectoryIndex index.html, ou en supprimant carrément cette ligne.
 
-puis relancer le serveur apache
+Puis, relançons le serveur Apache.
 
 ![image](https://github.com/user-attachments/assets/1962ba0e-fc9f-40a3-b488-ead7547c76f3)
 ![image](https://github.com/user-attachments/assets/f63bce8a-b134-47e0-b876-93b761ffe2ba)
- voila !
