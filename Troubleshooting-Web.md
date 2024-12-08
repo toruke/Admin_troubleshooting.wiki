@@ -108,8 +108,20 @@ pas de réel anomalye ici
 
 ![image](https://github.com/user-attachments/assets/7ed9c482-ee5b-4339-8b37-45abff272389)
  
-on vois un truc bizarre dans le partie VirtualHosts 
+on vois rien de très concluent 
+
+* regardons si tout va bien dans le fichier de configuration de www : 
+
+![image](https://github.com/user-attachments/assets/07bc28e4-b22f-4262-9d23-8edea4a44827)
+
+ici sur la ligne DirectoryIndex home.html va chercher home.html mais le problème c'est que le fichier n'existe pas donc il va nous renvoyer une erreur 404 
 
 ## Description du problème :
 
+l'erreur viens donc du fichier de configuration et le serveur va chercher une pages html qui n'exite pas et va donc retourner l'erreur 404 sur links 
+
 ## Proposition de solution :
+
+modifier le fichier www-woodytoys.lab.conf et soit supprimer la ligne DirectoryIndex home.html par DirectoryIndex index.html ou directement supprimer la ligne .
+
+puis relancer le serveur apache
