@@ -33,4 +33,6 @@ sur ma machine à l'ephec j'ai donc l'adresse ip de ma machine `10.4.205.233` et
 
 ![image](https://github.com/user-attachments/assets/3e8d0f6c-587d-449d-ad9e-05eb717d1459)
 
-* 
+* ici on vois la réponse du serveur 
+
+![image](https://github.com/user-attachments/assets/5524b1a4-fc37-4b18-ad98-8616fc5ddf15)
