@@ -21,9 +21,16 @@ sur ma machine à l'ephec j'ai donc l'adresse ip de ma machine `10.4.205.233` et
 
 * les trois premiers packet montre une triple handshake qui inisialise une connexion tcp car http 1.1 utilise specifiquement tcp et rien d'autre 
 
+* on peux voir que le port utiliser est bien le ports 80 du serveur et un port ephemeres du client
+![image](https://github.com/user-attachments/assets/3054712d-e638-475a-8765-dd253f3fb0c4)
+
 * on vois aussi que mon pc a envoyer une requetes http on vois apparaitre la méthode GET et la version de http ici 1.1 et l'URI /
 
 ![image](https://github.com/user-attachments/assets/61fb8d34-f83c-4872-aa9c-89365b3de26a)
 ![image](https://github.com/user-attachments/assets/3d02300a-b01f-420e-8c76-89aeaaeb016f)
 
-*
+* si on regarde se que ma machine a envoyer ont vois ici les champs qui nous donne tout les requetes optionel 
+
+![image](https://github.com/user-attachments/assets/3e8d0f6c-587d-449d-ad9e-05eb717d1459)
+
+* 
