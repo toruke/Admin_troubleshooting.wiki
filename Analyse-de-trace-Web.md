@@ -37,24 +37,33 @@
 ![image](https://github.com/user-attachments/assets/5524b1a4-fc37-4b18-ad98-8616fc5ddf15)
 
 ## Trace Web HTTPS:
+1. Connexion HTTPS :
+* J'ai capturé une trace HTTPS en me connectant à Moodle (137.74.73.10) depuis ma machine (10.4.205.233).
+* Contrairement à HTTP 1.1, on remarque plusieurs requêtes dans un seul paquet, grâce à l’optimisation apportée par HTTP/2.
 
-* ici on vois différente trace http2 j'ai lancer une connexion sur moodle  `137.74.73.10` avec ma machine `10.4.205.233`
 ![image](https://github.com/user-attachments/assets/b69a717e-3f22-4c24-8966-910c38f58b83)
-on peux remarquer qu'il y a déjà une différence il y a plusieurs requetes sur un seul packet 
-
-* ici on est en https et donc on utilise le port 443 a la place du port 80
+2. Utilisation du Port 443 :
+* HTTPS utilise le port 443 au lieu du port 80, réservé à HTTP non sécurisé.
 ![image](https://github.com/user-attachments/assets/a7dc197a-c34f-4cad-a545-a08f02a98f4c)
 
+3. Multiplexage:
+* HTTP/2 permet le multiplexage, c'est-à-dire la gestion de plusieurs requêtes en parallèle sans contrainte. Cela est visible dans la trace.
 
-* ici on vois plusieurs fois le protocole s'afficher c'est le Multiplexage des requetes qui permet la gestion de plusieurs requêtes en parallèle sans contrainte 
 ![image](https://github.com/user-attachments/assets/a6cc53c7-15f5-412b-9d42-9679424a032b)
-on va voir plus précisement se qu'il y a dedans
+
+* En analysant plus précisément les paquets, on peut observer les détails des différentes requêtes.
 ![image](https://github.com/user-attachments/assets/69e03525-16c8-4e86-abff-cceae8c8da99)
 
 ## déchiffrage de HTTPS sur Firefox: 
 
-* ici on va voir un probleme pour lire les packets https on va devoir trouve un moyen de les déchiffré:
-![image](https://github.com/user-attachments/assets/71e34e6b-30bf-451d-b193-2cd419694ec8)
-[https://wiki.wireshark.org/TLS#tls-decryption](TLS decryption)
+1. Problème HTTPS :
 
-* j'ai demander a chatgpt de m'aider a résoudre le probleme j'ai donc du recapturer une autre tracer et utiliser une clé ssl pour se faire j'ai du utiliser cette commande : `export SSLKEYLOGFILE=/home/<votre-utilisateur>/sslkeys.log` j'ai donc ma clé qui a été enregistrer dans un fichier sslkeys.log après sa je lance wireshark et je vais dans "Edit > Preferences > Protocols > TLS". dans le champs `(Pre)-Master-Secret log filename` on met l'accès au fichier. Puis je lance firefox-esr. et la j'ai déchiffré les packets .
+* Lors de la lecture de paquets HTTPS, les données sont chiffrées. Pour analyser ces paquets, il est nécessaire de les déchiffrer.
+![image](https://github.com/user-attachments/assets/71e34e6b-30bf-451d-b193-2cd419694ec8)
+2. Solution avec SSLKEYLOGFILE :
+
+* J'ai demandé de l’aide à ChatGPT et j’ai configuré une variable d'environnement pour exporter les clés TLS.
+* Commande utilisée : `export SSLKEYLOGFILE=/home/<votre-utilisateur>/sslkeys.log`
+* Ensuite, j’ai configuré Wireshark pour utiliser ce fichier en allant dans Edit > Preferences > Protocols > TLS, et en renseignant le chemin vers le fichier sslkeys.log.
+3. Résultat :
+* Après avoir relancé Firefox-ESR avec cette configuration, les paquets HTTPS sont désormais déchiffrés.
