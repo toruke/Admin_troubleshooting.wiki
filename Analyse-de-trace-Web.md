@@ -40,5 +40,7 @@ sur ma machine à l'ephec j'ai donc l'adresse ip de ma machine `10.4.205.233` et
 ## Trace Web HTTPS
 * ici on va voir un probleme pour lire les packets https on va devoir trouve un moyen de les déchiffré:
 ![image](https://github.com/user-attachments/assets/71e34e6b-30bf-451d-b193-2cd419694ec8)
-
 [https://wiki.wireshark.org/TLS#tls-decryption](TLS decryption)
+
+* le port source du serveur est différent il utilise le port 443 a la place de 80
+![image](https://github.com/user-attachments/assets/b189b370-70e6-4201-82e4-a13f5b7f136e)
