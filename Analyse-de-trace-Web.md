@@ -29,6 +29,17 @@
 4. Champs d’en-tête de la requête :
 * La requête contient plusieurs champs optionnels qui fournissent des informations supplémentaires sur le client.
 ![image](https://github.com/user-attachments/assets/3e8d0f6c-587d-449d-ad9e-05eb717d1459)
+* on a déjà vue la premiere la ligne de requête
+* `Host: httpforever.com` c'est le nom de domain ciblé par la requête.
+* `User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0` donne des information sur le client exemple ici il a vue que j'était sur firefox et linux la version du navigateur etc ...
+* `Accept: text/html, application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/png,image/svg+xml,*/*;q=0.8` spécifie les types MIME acceptés pour la réponse :
+
+* `Accept-Language: fr,fr-FR;q=0.8,en-US;q=0.5,en;q=0.3` Langues préféres pour la réponse : 
+* `Accept-Encoding: gzip, deflate` Méthodes de compression acceptées.
+* `Connection: keep-alive` Demande au serveur de garder la connexion TCP ouverte pour une réutilisation dans les requêtes suivantes.
+* `Upgrade-Insecure-Requests: 1` Indique que le client préfère que le serveur redirige automatiquement les requêtes HTTP non sécurisées (HTTP) vers HTTPS si possible.
+* `Sec-GPC: 1` Global Privacy Control (GPC) : Indique que l’utilisateur souhaite limiter le partage de ses données personnelles conformément aux réglementations de confidentialité (comme le RGPD ou la CCPA).
+* `Priority: u=0, i` Priorité HTTP/2 ou HTTP/3 (peut être transmis même dans HTTP/1.1 par compatibilité ascendante) :
 
 5. Réponse du serveur :
 * Le serveur répond avec un code `200 OK`, indiquant le succès de la requête.
