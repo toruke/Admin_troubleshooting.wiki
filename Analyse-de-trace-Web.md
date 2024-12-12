@@ -37,10 +37,27 @@ sur ma machine à l'ephec j'ai donc l'adresse ip de ma machine `10.4.205.233` et
 * on vois le MIME avec la ligne `Content-Type : text/html`
 ![image](https://github.com/user-attachments/assets/5524b1a4-fc37-4b18-ad98-8616fc5ddf15)
 
-## Trace Web HTTPS
+## Trace Web HTTPS:
+
+* ici on vois différente trace http2 j'ai lancer une connexion sur moodle  `137.74.73.10` avec ma machine `10.4.205.233`
+![image](https://github.com/user-attachments/assets/b69a717e-3f22-4c24-8966-910c38f58b83)
+on peux remarquer qu'il y a déjà une différence il y a plusieurs requetes sur un seul packet 
+
+* ici on est en https et donc on utilise le port 443 a la place du port 80
+![image](https://github.com/user-attachments/assets/a7dc197a-c34f-4cad-a545-a08f02a98f4c)
+
+
+* ici on vois plusieurs fois le protocole s'afficher c'est le Multiplexage des requetes qui permet la gestion de plusieurs requêtes en parallèle sans contrainte 
+![image](https://github.com/user-attachments/assets/a6cc53c7-15f5-412b-9d42-9679424a032b)
+
+* on va voir plus précisement se qu'il y a dedans
+
+![image](https://github.com/user-attachments/assets/69e03525-16c8-4e86-abff-cceae8c8da99)
+
+## déchiffrage de HTTPS sur Firefox: 
+
 * ici on va voir un probleme pour lire les packets https on va devoir trouve un moyen de les déchiffré:
 ![image](https://github.com/user-attachments/assets/71e34e6b-30bf-451d-b193-2cd419694ec8)
 [https://wiki.wireshark.org/TLS#tls-decryption](TLS decryption)
 
-* le port source du serveur est différent il utilise le port 443 a la place de 80
-![image](https://github.com/user-attachments/assets/b189b370-70e6-4201-82e4-a13f5b7f136e)
+* j'ai demander a chatgpt de m'aider a résoudre le probleme j'ai donc du recapturer une autre tracer et utiliser une clé ssl pour se faire j'ai du utiliser cette commande : `export SSLKEYLOGFILE=/home/<votre-utilisateur>/sslkeys.log` j'ai donc ma clé qui a été enregistrer dans un fichier sslkeys.log après sa je lance wireshark et je vais dans "Edit > Preferences > Protocols > TLS". dans le champs `(Pre)-Master-Secret log filename` on met l'accès au fichier. Puis je lance firefox-esr. et la j'ai déchiffré les packets .
