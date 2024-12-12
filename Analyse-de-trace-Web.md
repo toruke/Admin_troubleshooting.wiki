@@ -7,6 +7,23 @@
 3. l'analyse explique les rôles respectifs des machines intervenant dans l'échange
 4. l'analyse explique les champs d'en-tête du protocole en illustrant sur base de trames provenant de la trace. 
 5. l'analyse montre, sur base de la trace, quelle protocole transport est utilisé avec quels numéros de port.  L'étudiant justifie pourquoi le service transport choisi est adéquat pour le service applicatif concerné. 
+
+
 6. L'étudiant explique les étapes d'un échange HTTP 1.1 (classique), et présente les différents éléments du protocole sur base d'une conversation extraite de la trace.
 7. L'étudiant présente également une communication HTTP 2 ou HTTP3 (quic).  Il compare cette trace avec la précédente (HTTP classique), et met en avant les différences rencontrées, à la fois d'un point de vue théorique, et d'un point de vue pratique (sur la trace). 
 
+## Trace Web HTTP 1.1 :
+
+![image](https://github.com/user-attachments/assets/03d94ea7-b539-46ca-8f65-1fadfb0a3cc2)
+
+* voici une trace web qui va nous montrez comment fonctinne le protocole http ici j'ai contacter la page web `http://forever.com`
+sur ma machine à l'ephec j'ai donc l'adresse ip de ma machine `10.4.205.233` et l'adresse du site `146.190.62.39` 
+
+* les trois premiers packet montre une triple handshake qui inisialise une connexion tcp car http 1.1 utilise specifiquement tcp et rien d'autre 
+
+* on vois aussi que mon pc a envoyer une requetes http on vois apparaitre la méthode GET et la version de http ici 1.1 et l'URI /
+
+![image](https://github.com/user-attachments/assets/61fb8d34-f83c-4872-aa9c-89365b3de26a)
+![image](https://github.com/user-attachments/assets/3d02300a-b01f-420e-8c76-89aeaaeb016f)
+
+*
