@@ -16,23 +16,27 @@
 
 ![image](https://github.com/user-attachments/assets/03d94ea7-b539-46ca-8f65-1fadfb0a3cc2)
 
-* voici une trace web qui va nous montrez comment fonctinne le protocole http ici j'ai contacter la page web `http://forever.com`
+* Voici une trace web qui va nous montrez comment fonctinne le protocole http ici j'ai contacter la page web `http://forever.com`
 sur ma machine à l'ephec j'ai donc l'adresse ip de ma machine `10.4.205.233` et l'adresse du site `146.190.62.39` 
 
-* les trois premiers packet montre une triple handshake qui inisialise une connexion tcp car http 1.1 utilise specifiquement tcp et rien d'autre 
+* Les trois premiers packet montre une triple handshake qui inisialise une connexion tcp car http 1.1 utilise specifiquement tcp et rien d'autre 
 
-* on peux voir que le port utiliser est bien le ports 80 du serveur et un port ephemeres du client
+* On peux voir que le port utiliser est bien le ports 80 du serveur et un port ephemeres du client(packet envoyer depuis le serveur)
 ![image](https://github.com/user-attachments/assets/3054712d-e638-475a-8765-dd253f3fb0c4)
 
-* on vois aussi que mon pc a envoyer une requetes http on vois apparaitre la méthode GET et la version de http ici 1.1 et l'URI /
-
+* On vois aussi que mon pc a envoyer une requetes http on vois apparaitre la méthode GET et la version de http ici 1.1 et l'URI /
 ![image](https://github.com/user-attachments/assets/61fb8d34-f83c-4872-aa9c-89365b3de26a)
 ![image](https://github.com/user-attachments/assets/3d02300a-b01f-420e-8c76-89aeaaeb016f)
 
-* si on regarde se que ma machine a envoyer ont vois ici les champs qui nous donne tout les requetes optionel 
+* Si on regarde se que ma machine a envoyer ont vois ici les champs qui nous donne tout les requetes optionel 
 
 ![image](https://github.com/user-attachments/assets/3e8d0f6c-587d-449d-ad9e-05eb717d1459)
 
-* ici on vois la réponse du serveur 
-
+* Ici on vois la réponse du serveur a la méthode GET on a donc une réponse 200 OK Succès de la requête
+* on vois aussi tout les champs optionel qui vont nous donnée des infos supplémentaire
+* on vois le MIME avec la ligne `Content-Type : text/html`
 ![image](https://github.com/user-attachments/assets/5524b1a4-fc37-4b18-ad98-8616fc5ddf15)
+
+## Trace Web HTTPS
+ici on va voir un probleme pour lire les packets https :
+![image](https://github.com/user-attachments/assets/71e34e6b-30bf-451d-b193-2cd419694ec8)
