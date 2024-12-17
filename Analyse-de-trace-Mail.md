@@ -87,6 +87,8 @@ a0009 OK Close completed (0.002 + 0.000 + 0.001 secs).
 * BYE Logging out
 a0010 OK Logout completed (0.001 + 0.000 secs).`
 le serveur deconnect le client fin de la transmission
+![image](https://github.com/user-attachments/assets/f0431401-9151-47af-ad39-5477fed1a4de)
+* voici un exemple pour montrez a quoi resemble chaque trame envoyer avec IMAP
 
 ### en résumé 4 étapes sont important a noter ici: 
 
