@@ -28,13 +28,17 @@ on peux voir que la trace utilise tcp pour initialiser une connexion
 * `250 2.1.5 Ok` le message a été transmit au serveur
 * `DATA` indique le début de l’envoi du courrier par le client. Pour signaler que cet envoi est terminé, le client devra envoyer une ligne composée d’un point unique (séquence <CR><LF>.<CR><LF>)
 * `354 End data with <CR><LF>.<CR><LF>` c'est la réponse typique a la command DATA
-* `here is an exemple of an email
+* here is an exemple of an email
 
 let's end this message now.
-.` le message que j'ai écrit
+. le message que j'ai écrit
 * `250 2.0.0 Ok: queued as CFCACC80C7` signifie la fin de mon message et que sa a bien été reçus au serveur
 * `quit` la command qui permet de finir le message
 * `221 2.0.0 Bye` Le serveur ferme son canal de transmission. 
+
+![image](https://github.com/user-attachments/assets/95f70de5-2c39-4f5d-b641-bbc3e5d8da30)
+dans les echange
+* ici j'ai pris un exemple pour montrez se que contient un packet SMTP on vois le message du serveur qui annonce la fin de la transmission.
 
 ## Analyse de la trace IMAP:
 * Voici l'echange qu'on observe .
@@ -46,4 +50,47 @@ let's end this message now.
 ![image](https://github.com/user-attachments/assets/602f771a-af19-4b86-8a22-57f25601b122)
 ![image](https://github.com/user-attachments/assets/3f7656a9-e0df-4067-b99c-a974ce3b1a3e)
 ![image](https://github.com/user-attachments/assets/eed06a03-c0b7-40ad-a06d-ebd4ed6d66d6)
-* 
+* `* OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE LITERAL+ AUTH=PLAIN] Dovecot (Ubuntu) ready.`
+Cette ligne est un message de bienvenue envoyé par un serveur IMAP, en l'occurrence Dovecot 
+* `a0000 AUTHENTICATE PLAIN dHV0dQB0dXR1AGNpc2Nv` message envoyer par le client 
+* `a0000 OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE SORT SORT=DISPLAY THREAD=REFERENCES THREAD=REFS THREAD=ORDEREDSUBJECT MULTIAPPEND URL-PARTIAL CATENATE UNSELECT CHILDREN NAMESPACE UIDPLUS LIST-EXTENDED I18NLEVEL=1 CONDSTORE QRESYNC ESEARCH ESORT SEARCHRES WITHIN CONTEXT=SEARCH LIST-STATUS BINARY MOVE SNIPPET=FUZZY PREVIEW=FUZZY LITERAL+ NOTIFY] Logged in`
+message du serveur pour dire que le message a été accepter
+* `a0001 CAPABILITY
+a0002 ENABLE UTF8=ACCEPT
+a0003 LIST "" ""` 
+Le client vérifie les capacités du serveur.
+Il active le support de UTF-8.
+Il demande la liste des boîtes aux lettres au niveau racine.
+* `* CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE SORT SORT=DISPLAY THREAD=REFERENCES THREAD=REFS THREAD=ORDEREDSUBJECT MULTIAPPEND URL-PARTIAL CATENATE UNSELECT CHILDREN NAMESPACE UIDPLUS LIST-EXTENDED I18NLEVEL=1 CONDSTORE QRESYNC ESEARCH ESORT SEARCHRES WITHIN CONTEXT=SEARCH LIST-STATUS BINARY MOVE SNIPPET=FUZZY PREVIEW=FUZZY LITERAL+ NOTIFY
+a0001 OK Capability completed (0.001 + 0.000 secs).
+a0002 OK Enabled (0.001 + 0.000 secs).
+\* LIST (\Noselect) "/" ""
+a0003 OK List completed (0.001 + 0.000 secs).`
+le message pour accepter tout se qui a été demander précédament
+* `a0004 SELECT "INBOX"` 
+le client demande l'accès a la MailBox
+
+* `* FLAGS (\Answered \Flagged \Deleted \Seen \Draft)
+\* OK [PERMANENTFLAGS (\Answered \Flagged \Deleted \Seen \Draft \*)] Flags permitted.
+\* 4 EXISTS
+\* 4 RECENT
+\* OK [UNSEEN 1] First unseen.
+\* OK [UIDVALIDITY 1734454646] UIDs valid
+\* OK [UIDNEXT 5] Predicted next UID
+a0004 OK [READ-WRITE] Select completed (0.002 + 0.000 + 0.001 secs).`
+en gros ses lignes accepte la demand
+* `a0009 CLOSE
+a0010 LOGOUT`
+le client quit la mailbox et l'envoie au serveur 
+* `
+a0009 OK Close completed (0.002 + 0.000 + 0.001 secs).
+* BYE Logging out
+a0010 OK Logout completed (0.001 + 0.000 secs).`
+le serveur deconnect le client fin de la transmission
+
+### en résumé 4 étapes sont important a noter ici: 
+
+    l’authentification (notez le mot de passe en clair, pratique à bannir aujourd’hui),
+    la consultation de l’état de la boîte mail,
+    la récupération de l’en-tête du premier message et le marquage de ce dernier comme “lu”,
+    la fin de la conversation.
