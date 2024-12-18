@@ -36,13 +36,13 @@ Pourrez-vous faire en sorte que le directeur puisse à nouveau accéder à l'int
 
 ## Description du problème :
 * Le login de l'utilisateur est incorrect, ce qui empêche la consultation de la mailbox.  
-* Une erreur de résolution de nom sur `smtp.woodytoys.lab` empêche de trouver l'adresse IP correspondante.
+* Une erreur de résolution de nom sur `smtp.woodytoys.lab` empêche de trouver l'adresse IP correspondante.on pourrais imaginer que le service postfix tourne sur se serveur il vaudrais donc réglé le probleme pour pouvoir envoyer des mail.
 
 ---
 
 ## Proposition de solution :
 * Modifier les informations de login :  
   - Corriger cela dans le fichier `.muttrc`.  
-  - Ou bien modifier directement le mot de passe de l'utilisateur `toto` sur le serveur mail.  
+  - Ou bien modifier directement le mot de passe de l'utilisateur `toto` sur le serveur mail.
 
 * Ajouter une ligne dans le fichier de zone DNS du serveur SOA pour inclure l'adresse IP de `smtp.woodytoys.lab`.
