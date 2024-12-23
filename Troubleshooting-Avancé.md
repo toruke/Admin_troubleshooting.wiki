@@ -10,7 +10,22 @@ Pourrez-vous faire en sorte que le directeur puisse à nouveau accéder à l'int
 
 
 ## Collecte des symptômes :
-![image](https://github.com/user-attachments/assets/bacd01fc-3e43-418c-a307-d141e82cbe35)
+* regardons si tout les adresses sont joingnable pour sela je vais utiliser un ping et un dig vois se qui ne fonctionne pas:
+![image](https://github.com/user-attachments/assets/f25e14d4-4b5a-4ece-abbc-8015a7168141)
+![image](https://github.com/user-attachments/assets/635dfd37-8893-4a88-acbe-b40db8d545ef)
+on vois qu'il y a un probleme pour joindre le serveur www regardons via wireshark
+![image](https://github.com/user-attachments/assets/2f79d8e2-9d69-495c-b218-cb4a3093d77e)
+on vois que la réponse donnée est 192.168.0.7 il y a bien un résolution du nom de domain mais se n'est pas la bonne adresse si je regarde sur le serveur www directement j'ai sa:
+![image](https://github.com/user-attachments/assets/437b0c62-928c-44be-91e2-5dbd75a7037f)
+il faut donc aller modifier sa dans les fichiers de zone du soa
+![image](https://github.com/user-attachments/assets/c302cc3f-1ee9-458e-9bbf-6f84bad35759)
+on regarde si tout est bon 
+![image](https://github.com/user-attachments/assets/3f14b61f-79b3-4d75-8ddd-45f9db6f3b96)
+puis on lancer `service named reload` pour relancer le service
+
+
+
+* ![image](https://github.com/user-attachments/assets/bacd01fc-3e43-418c-a307-d141e82cbe35)
 on vois qu'on a une erreur il nous dit d'aller voir dans les logs
 ![image](https://github.com/user-attachments/assets/c2238991-83a5-4e8a-a9f5-2bfb88cbabc9)
 on regarde ici dans les logs mais rien n'est affichier dedans peut-etre que les logs sont mal configurer et ne pointe pas vers c'est fichier 
@@ -23,6 +38,8 @@ il manquais bien les dossier
     /etc/apache2/mods-enabled
     /etc/apache2/sites-enabled
 et on voyais une erreur relative a mpm
+
+
 * donc quand je démarre le service on vois sa 
 ![image](https://github.com/user-attachments/assets/e1993dc0-8513-4c33-adbb-f78075fe7412)
 normalement le service ne devrait pas fonctionner sur la loopback mais sur tout le réseau `192.168.0.0/24`
@@ -30,8 +47,9 @@ allons voir si le service fonctionne réellement sur la loopback grace a netstat
 ![image](https://github.com/user-attachments/assets/45a6861d-ad59-401d-a914-6bc203cb08b0)
 on vois que le service fonctionne sur l'adresse de la loopback
 ![image](https://github.com/user-attachments/assets/01a87c08-24fd-454c-a821-9eab2f6fb298)
-tout se passe dans le fichier ports.conf:
+tout se passe dans le fichier ports.conf et www-woodytoys-lab.conf:
 ![image](https://github.com/user-attachments/assets/8d2098fa-fe87-4ac2-937e-4344fe6d8122)
+![image](https://github.com/user-attachments/assets/3f851299-71d7-4280-aaaa-8f2a39c599b5)
 
 ## Description du problème :
 * dossier non crée ou supprimer et probleme avec tout les fichier de base sur le serveur web :`/etc/apache2/mods-enabled`,`/etc/apache2/sites-enabled` etc... crée des erreur et empeche de lancer les service apache2
