@@ -10,6 +10,7 @@ Pourrez-vous faire en sorte que le directeur puisse à nouveau accéder à l'int
 
 
 ## Collecte des symptômes :
+
 * regardons si tout les adresses sont joingnable pour sela je vais utiliser un ping et un dig vois se qui ne fonctionne pas:
 ![image](https://github.com/user-attachments/assets/f25e14d4-4b5a-4ece-abbc-8015a7168141)
 ![image](https://github.com/user-attachments/assets/635dfd37-8893-4a88-acbe-b40db8d545ef)
@@ -21,12 +22,14 @@ il faut donc aller modifier sa dans les fichiers de zone du soa
 ![image](https://github.com/user-attachments/assets/c302cc3f-1ee9-458e-9bbf-6f84bad35759)
 on regarde si tout est bon 
 ![image](https://github.com/user-attachments/assets/3f14b61f-79b3-4d75-8ddd-45f9db6f3b96)
-puis on lancer `service named reload` pour relancer le service
+on peux utiliser la command `rndc flush` sur le résolveur pour vidé sa cache et puis on lancer `service named reload` pour relancer le service
+![image](https://github.com/user-attachments/assets/b08c348c-f81f-45a5-9e32-2e5e0cf3b87c)
 
 
+## suite
 
-* ![image](https://github.com/user-attachments/assets/bacd01fc-3e43-418c-a307-d141e82cbe35)
-on vois qu'on a une erreur il nous dit d'aller voir dans les logs
+* on vois qu'on a une erreur il nous dit d'aller voir dans les logs
+![image](https://github.com/user-attachments/assets/bacd01fc-3e43-418c-a307-d141e82cbe35)
 ![image](https://github.com/user-attachments/assets/c2238991-83a5-4e8a-a9f5-2bfb88cbabc9)
 on regarde ici dans les logs mais rien n'est affichier dedans peut-etre que les logs sont mal configurer et ne pointe pas vers c'est fichier 
 ![image](https://github.com/user-attachments/assets/07ed22a6-55ca-43e1-affe-abe7332179c1)
@@ -38,6 +41,9 @@ il manquais bien les dossier
     /etc/apache2/mods-enabled
     /etc/apache2/sites-enabled
 et on voyais une erreur relative a mpm
+
+## suite
+
 
 
 * donc quand je démarre le service on vois sa 
