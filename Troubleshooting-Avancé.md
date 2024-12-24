@@ -56,6 +56,14 @@ on vois que le service fonctionne sur l'adresse de la loopback
 tout se passe dans le fichier ports.conf et www-woodytoys-lab.conf:
 ![image](https://github.com/user-attachments/assets/8d2098fa-fe87-4ac2-937e-4344fe6d8122)
 ![image](https://github.com/user-attachments/assets/3f851299-71d7-4280-aaaa-8f2a39c599b5)
+on peux tester de voir si le site fonctionne avec links `http://www.woodytoys.lab` pour commencer 
+![Capture d’écran du 2024-12-24 10-33-09](https://github.com/user-attachments/assets/a2ca8676-3558-4e6e-ada2-976bbdfa6d16)
+![image](https://github.com/user-attachments/assets/172b145f-c6a8-4325-8259-3d821e8ac07a)
+on a bien accès au site voyons avec la command : `links http://www`
+je lance wireshark sur le client qui va la command voici se que wireshark renvoie 
+![image](https://github.com/user-attachments/assets/84dfbbc1-8532-4cec-a222-321f8d84b0e7)
+on vois ici que le client envoie `www.woodytoys.tab` a la place de `www.woodytoys.lab`
+
 
 ## Description du problème :
 * dossier non crée ou supprimer et probleme avec tout les fichier de base sur le serveur web :`/etc/apache2/mods-enabled`,`/etc/apache2/sites-enabled` etc... crée des erreur et empeche de lancer les service apache2
