@@ -11,7 +11,7 @@ Pourrez-vous faire en sorte que le directeur puisse à nouveau accéder à l'int
 
 ## Collecte des symptômes :
 
-* Regardons si toutes les adresses sont joignables. Pour cela, je vais utiliser un ping et un dig pour voir ce qui ne fonctionne pas :
+1. Regardons si toutes les adresses sont joignables. Pour cela, je vais utiliser un ping et un dig pour voir ce qui ne fonctionne pas :
 
 ![image](https://github.com/user-attachments/assets/f25e14d4-4b5a-4ece-abbc-8015a7168141)
 ![image](https://github.com/user-attachments/assets/635dfd37-8893-4a88-acbe-b40db8d545ef)
@@ -39,7 +39,7 @@ On peut utiliser la commande `rndc flush` sur le résolveur pour vider son cache
 
 ## suite
 
-* On voit qu'on a une erreur, qui nous demande d'aller voir dans les logs.
+2. On voit qu'on a une erreur, qui nous demande d'aller voir dans les logs.
 
 ![image](https://github.com/user-attachments/assets/bacd01fc-3e43-418c-a307-d141e82cbe35)
 ![image](https://github.com/user-attachments/assets/c2238991-83a5-4e8a-a9f5-2bfb88cbabc9)
@@ -61,7 +61,7 @@ Et on voyait une erreur relative à mpm.
 
 ## suite
 
-* donc quand je démarre le service on vois sa 
+3. donc quand je démarre le service on vois sa 
 
 ![image](https://github.com/user-attachments/assets/e1993dc0-8513-4c33-adbb-f78075fe7412)
 
@@ -83,8 +83,9 @@ on peux tester de voir si le site fonctionne avec links `http://www.woodytoys.la
 
 ![Capture d’écran du 2024-12-24 10-33-09](https://github.com/user-attachments/assets/a2ca8676-3558-4e6e-ada2-976bbdfa6d16)
 ![image](https://github.com/user-attachments/assets/172b145f-c6a8-4325-8259-3d821e8ac07a)
+### Suite
 
-on a bien accès au site voyons avec la command : `links http://www`
+4. on a bien accès au site voyons avec la command : `links http://www`
 je lance wireshark sur le client qui va la command voici se que wireshark renvoie 
 
 ![image](https://github.com/user-attachments/assets/84dfbbc1-8532-4cec-a222-321f8d84b0e7)
@@ -101,18 +102,25 @@ voila le probleme a été résolue le directeur peux a nouveau utiliser www.wood
 
 
 ## Description du problème :
-* dossier non crée ou supprimer et probleme avec tout les fichier de base sur le serveur web :`/etc/apache2/mods-enabled`,`/etc/apache2/sites-enabled` etc... crée des erreur et empeche de lancer les service apache2
+1. le premier probleme : c’est que dans le fichier de zone du soa il y a une mauvais adresses écrite et donc le serveur est injoignable car il cherche l'adresse 192.168.0.7 alors que cette machine n'existe pas
 
-* le service fonctionne sur la loopback il faudrait qu'il fonctionne sur tout le réseau local :`192.168.0.0/24` dans ports.conf 
+2. deuxieme probleme : dossier non crée ou supprimer et probleme avec tout les fichier de base sur le serveur web :`/etc/apache2/mods-enabled`,`/etc/apache2/sites-enabled` etc... crée des erreur et empeche de lancer les service apache2
+
+3. le service fonctionne sur la loopback il faudrait qu'il fonctionne sur tout le réseau local :`192.168.0.0/24` dans ports.conf 
+4. le poste directeur a un fichier qui a été modifier /etc/resolv.conf on a l'adresse qui n'est plus woodytoys.lab mais woodytoys.tab se qui empeche d'accéder a la page web avec la command `links http://www`
 
 ## Proposition de solution :
 
-* solution apporter ici crée les dossier en question 
+1. modifier le fichier de zone changer le 7 par un 4 car c'est l'adresse du serveur www
+
+2. solution apporter ici crée les dossier en question 
 
 ![image](https://github.com/user-attachments/assets/22495782-f77b-4aff-9187-63ef6adad09d)
 
-* solution modifier le fichier ports.conf avec a la place de `127.0.0.1` une *
+3. solution modifier le fichier ports.conf avec a la place de `127.0.0.1` une *
 
 ![image](https://github.com/user-attachments/assets/2eff5d35-8b24-415e-b7f5-761fbed53bd1)
 
 netstat pour voir que sela fonctionne
+
+4. modifier dans le fichier la ligne ou il est écrite woodytoys.tab par woodytoys.lab
