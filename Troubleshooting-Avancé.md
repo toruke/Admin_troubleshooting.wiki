@@ -62,7 +62,16 @@ on peux tester de voir si le site fonctionne avec links `http://www.woodytoys.la
 on a bien accès au site voyons avec la command : `links http://www`
 je lance wireshark sur le client qui va la command voici se que wireshark renvoie 
 ![image](https://github.com/user-attachments/assets/84dfbbc1-8532-4cec-a222-321f8d84b0e7)
-on vois ici que le client envoie `www.woodytoys.tab` a la place de `www.woodytoys.lab`
+on vois ici que le client envoie `www.woodytoys.tab` a la place de `www.woodytoys.lab` tout se passe sur le post clients donc l'erreur viens certainement du poste clients directeur
+le client directeur utilise enfait un fichier resolv.conf qui permet au lieu d'utiliser le nom de domain complain FQDN le nom de la machine directement www mais le fichier a été altéré il faut donc le modifier a nouveau 
+![image](https://github.com/user-attachments/assets/04d01553-ede2-47f9-b6ea-4a02c6afb4a5)
+![image](https://github.com/user-attachments/assets/6488105a-ac11-4944-a50f-10b58d88c4ac)
+![image](https://github.com/user-attachments/assets/ca47e709-b570-4807-a2ee-e90a392b5240)
+![image](https://github.com/user-attachments/assets/893d7bf6-8a91-425f-a719-d9fa4d9b72f0)
+voila le probleme a été résolue le directeur peux a nouveau utiliser www.woodytoys.lab sans devoir préciser woodytoys.lab
+
+
+
 
 
 ## Description du problème :
