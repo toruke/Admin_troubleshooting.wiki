@@ -36,3 +36,4 @@ Le numéro de séquence relatif est positionné à 0 pour faciliter la lecture e
 * [It-connect](https://www.it-connect.fr/le-suivi-dune-connexion-tcp-avec-wireshark/)
 * [RFC 9293](https://datatracker.ietf.org/doc/html/rfc9293)
 * [syllabus admin 1](https://vvandenschrieck.github.io/syllabus-admin-I/2-couche-transport/2.3.%20TCP.html)
+* [cours.zaretti.be](https://cours.zaretti.be/courses/networking/bases-des-reseaux/lessons/le-protocole-tcp/)
