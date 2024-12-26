@@ -38,6 +38,11 @@ La gestion de la fenêtre glissante dans TCP est essentielle pour garantir un tr
 
 En cas de timeout (perte sévère), TCP réagit plus drastiquement en réduisant considérablement la fenêtre et en revenant à l'état initial de SlowStart, afin de réévaluer prudemment la capacité du réseau.
 
+![image](https://cours.zaretti.be/wp-content/uploads/2023/10/tcp-events.gif)
+* SlowStart (en bleu)
+* CongestionAvoidance (en vert)
+* FastRecovery (en orange)
+* Loss (en rouge): Le point d’explosion sur le graphique indique une perte importante de données, causée par un timeout.
 # Bibliographie :
 
 * [Etica.org](https://fr.eitca.org/la-cyber-s%C3%A9curit%C3%A9/eitc-est-les-fondamentaux-des-r%C3%A9seaux-informatiques-cnf/protocoles-Internet/comment-TCP-g%C3%A8re-les-erreurs-et-utilise-Windows/examen-examine-comment-TCP-g%C3%A8re-les-erreurs-et-utilise-Windows/quels-m%C3%A9canismes-TCP-utilise-t-il-pour-la-gestion-des-erreurs-lors-de-la-transmission-de-donn%C3%A9es/)
