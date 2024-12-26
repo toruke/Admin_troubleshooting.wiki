@@ -23,10 +23,20 @@ Le numéro de séquence relatif est positionné à 0 pour faciliter la lecture e
 ![image](https://github.com/user-attachments/assets/2dfa9895-d2e6-4647-badb-32615dd94ab5)
 ![image](https://cours.zaretti.be/wp-content/uploads/2023/08/sliding.gif)
 
-# Les mécanismes de contrôle de congestion
-* L'objectif principal du contrôle de congestion est d'éliminer la congestion.
-* Lorsque la demande totale du trafic excède la capacité (throughput) du lien, cette demande doit être réduite.
-* Sinon, congestion collapse potentiel... (événement couramment observé en 1986 avant l'ajout du contrôle de congestion)
+# Les mécanismes de contrôle de congestion:
+
+La gestion de la fenêtre glissante dans TCP est essentielle pour garantir un transfert de données fiable. Elle repose sur trois phases principales : SlowStart, CongestionAvoidance et FastRecovery, qui permettent de réguler la taille de la fenêtre de transmission en fonction des conditions du réseau pour éviter la congestion.
+
+1. SlowStart :
+    Cette phase initiale augmente la taille de la fenêtre de manière exponentielle au début d'une connexion, jusqu'à atteindre un seuil ou détecter une perte de paquet. Cela permet d'explorer rapidement la capacité du réseau tout en limitant les risques de congestion.
+
+2. CongestionAvoidance :
+    Une fois le seuil atteint, la croissance de la fenêtre devient additive (augmentation modérée) pour prévenir la saturation du réseau. Cette phase se poursuit jusqu'à la détection d'une perte de paquet.
+
+3. FastRecovery :
+    Si une perte est détectée via des accusés de réception en double, la taille de la fenêtre est réduite de façon mesurée (sans retourner en SlowStart). La croissance reprend ensuite de manière additive pour stabiliser rapidement le réseau.
+
+En cas de timeout (perte sévère), TCP réagit plus drastiquement en réduisant considérablement la fenêtre et en revenant à l'état initial de SlowStart, afin de réévaluer prudemment la capacité du réseau.
 
 # Bibliographie :
 
@@ -37,3 +47,7 @@ Le numéro de séquence relatif est positionné à 0 pour faciliter la lecture e
 * [RFC 9293](https://datatracker.ietf.org/doc/html/rfc9293)
 * [syllabus admin 1](https://vvandenschrieck.github.io/syllabus-admin-I/2-couche-transport/2.3.%20TCP.html)
 * [cours.zaretti.be](https://cours.zaretti.be/courses/networking/bases-des-reseaux/lessons/le-protocole-tcp/)
+
+# utilisation de l'ia :
+
+* J'ai utilisé ChatGPT essentiellement pour corriger des fautes d'orthographe et rendre le texte plus clair sur la congestion.
