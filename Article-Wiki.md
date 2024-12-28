@@ -53,6 +53,7 @@ Cette capture montre un exemple classique d'utilisation combinée de STUN et TUR
 
 * STUN est utilisé pour découvrir l'adresse IP publique et les ports externes.
 * TURN est utilisé pour relayer les données lorsque le NAT empêche une connexion directe.
+
 ## Bibliographie
 
 - [RFC 5389 - STUN](https://tools.ietf.org/html/rfc5389)  
@@ -64,3 +65,6 @@ Cette capture montre un exemple classique d'utilisation combinée de STUN et TUR
 
 - STUN est souvent utilisé en combinaison avec d'autres protocoles comme **ICE** (Interactive Connectivity Establishment) pour maximiser la connectivité.
 - Les développeurs peuvent implémenter STUN à l'aide de bibliothèques open source telles que [pjsip](https://www.pjsip.org/) ou [libnice](https://libnice.freedesktop.org/).
+
+## explication de l'utilisation de l'ia :
+Ici, j'ai utilisé ChatGPT pour créer le texte. Je lui ai donné un cadre et je lui ai demandé de me fournir les informations sur lesquelles il se base. Ensuite, j'ai modifié certaines parties qui me paraissaient incompréhensibles ou mal expliquées grâce à des sites web où j'ai pu trouver des illustrations et des exemples parlants. Je lui ai donné des images d'une trace sur le protocole étudié et je lui ai demandé de m'expliquer ce qui se passait.
