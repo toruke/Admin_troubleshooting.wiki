@@ -45,14 +45,22 @@ Bien que STUN soit très utile, il présente certaines limites :
 - **WebRTC** : Communication en temps réel dans les navigateurs.
 - **Jeux en ligne** : Facilitation des connexions directes entre joueurs.
 
-## Ressources supplémentaires
+## Bibliographie
 
 - [RFC 5389 - STUN](https://tools.ietf.org/html/rfc5389)  
 - [TURN et STUN : Différences et complémentarités](https://en.wikipedia.org/wiki/STUN)
+- [Chat de création de l'article Chatgpt](https://chatgpt.com/share/676ff960-d000-8012-9ce6-12e64f01de0e)
+- [Clearlyip image et explication du fonctionnement](https://clearlyip.com/2021/12/07/the-stun-protocol/)
 
 ---
-
+### image
+![image](https://github.com/user-attachments/assets/976dc0bf-601a-4c2a-a2f2-3a8f25e38182)
+![image](https://github.com/user-attachments/assets/1f2f1cbf-231b-489d-830e-e38efb2a0b60)
+![image](https://github.com/user-attachments/assets/1a847944-9d5c-4581-ab6d-5def3c3231ce)
+![Stun Protocol](https://github.com/user-attachments/assets/9ee32b29-1923-4ad6-803a-ccf00cf4534b)
+![stun_voip1](https://github.com/user-attachments/assets/3dc0c3f2-f101-4a20-b3b9-a3f915c630ca)
 ### Notes
+
 
 - STUN est souvent utilisé en combinaison avec d'autres protocoles comme **ICE** (Interactive Connectivity Establishment) pour maximiser la connectivité.
 - Les développeurs peuvent implémenter STUN à l'aide de bibliothèques open source telles que [pjsip](https://www.pjsip.org/) ou [libnice](https://libnice.freedesktop.org/).
