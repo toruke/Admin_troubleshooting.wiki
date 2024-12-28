@@ -14,17 +14,16 @@ STUN a deux objectifs principaux :
 2. Identifier le type de NAT (Full Cone, Restricted Cone, Symmetric, etc.) afin de déterminer si une communication directe est possible.
 
 ## Fonctionnement
-
 STUN fonctionne selon les étapes suivantes :
 
-1. **Requête au serveur STUN**  
-   Le client envoie une requête STUN à un serveur STUN situé sur Internet.
-   
-2. **Réponse du serveur STUN**  
-   Le serveur répond en fournissant l'adresse IP publique et le port externe utilisés par le client.
+![image](https://github.com/user-attachments/assets/9dacde7a-e9ab-47f2-844f-a39a32db4087)
 
-3. **Identification du type de NAT**  
-   STUN aide également à comprendre la manière dont le NAT traite les connexions, ce qui est crucial pour établir des communications pair-à-pair.
+1. Le point de terminaison, dans ce cas un téléphone IP utilisant le protocole SIP avec l'adresse IP privée 192.168.1.25, envoie une requête STUN via le routeur (192.168.1.254) au serveur STUN (66.185.18.43) en utilisant le port source 5060.
+
+2. Le routeur (192.168.1.254) retransmet la requête au serveur STUN (66.185.18.43) et change le port de 5060 à 14060.
+
+3. Le serveur STUN (66.185.18.43) répond au point de terminaison en envoyant les informations à l'adresse IP externe 66.185.18.42 du routeur, spécifiant que la demande a été reçue de l'adresse IP publique et du port 14060 du routeur.
+
 
 ## Protocoles et ports
 
@@ -45,6 +44,15 @@ Bien que STUN soit très utile, il présente certaines limites :
 - **WebRTC** : Communication en temps réel dans les navigateurs.
 - **Jeux en ligne** : Facilitation des connexions directes entre joueurs.
 
+## Trace STUN
+![Capture d'écran 2024-12-28 143507](https://github.com/user-attachments/assets/64a90c82-2fe3-4a09-ba7e-f6f42dd1a25c)
+
+![image](https://github.com/user-attachments/assets/976dc0bf-601a-4c2a-a2f2-3a8f25e38182)
+
+Cette capture montre un exemple classique d'utilisation combinée de STUN et TURN :
+
+* STUN est utilisé pour découvrir l'adresse IP publique et les ports externes.
+* TURN est utilisé pour relayer les données lorsque le NAT empêche une connexion directe.
 ## Bibliographie
 
 - [RFC 5389 - STUN](https://tools.ietf.org/html/rfc5389)  
@@ -53,14 +61,6 @@ Bien que STUN soit très utile, il présente certaines limites :
 - [Clearlyip image et explication du fonctionnement](https://clearlyip.com/2021/12/07/the-stun-protocol/)
 
 ---
-### image
-![image](https://github.com/user-attachments/assets/976dc0bf-601a-4c2a-a2f2-3a8f25e38182)
-![image](https://github.com/user-attachments/assets/1f2f1cbf-231b-489d-830e-e38efb2a0b60)
-![image](https://github.com/user-attachments/assets/1a847944-9d5c-4581-ab6d-5def3c3231ce)
-![Stun Protocol](https://github.com/user-attachments/assets/9ee32b29-1923-4ad6-803a-ccf00cf4534b)
-![stun_voip1](https://github.com/user-attachments/assets/3dc0c3f2-f101-4a20-b3b9-a3f915c630ca)
-### Notes
-
 
 - STUN est souvent utilisé en combinaison avec d'autres protocoles comme **ICE** (Interactive Connectivity Establishment) pour maximiser la connectivité.
 - Les développeurs peuvent implémenter STUN à l'aide de bibliothèques open source telles que [pjsip](https://www.pjsip.org/) ou [libnice](https://libnice.freedesktop.org/).
